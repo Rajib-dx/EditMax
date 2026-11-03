@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*pyc
+
+# Neural model weights and downloaded checkpoints (~200MB+)
+models/
+*.onnx
+*.pt
+*.pth
+
+# Pipeline processing I/O
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
