@@ -1,0 +1,1 @@
+# EditMax Core Specialists Package
